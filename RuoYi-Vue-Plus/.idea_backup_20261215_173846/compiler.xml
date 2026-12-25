@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+    </annotationProcessing>
+    <bytecodeTargetLevel target="21">
+      <module name="ruoyi-admin" target="21" />
+      <module name="ruoyi-ai" target="21" />
+      <module name="ruoyi-api" target="21" />
+      <module name="ruoyi-biz" target="21" />
+      <module name="ruoyi-biz-ad" target="21" />
+      <module name="ruoyi-biz-appointment" target="21" />
+      <module name="ruoyi-biz-boarding" target="21" />
+      <module name="ruoyi-biz-cashier" target="21" />
+      <module name="ruoyi-biz-commission" target="21" />
+      <module name="ruoyi-biz-common" target="21" />
+      <module name="ruoyi-biz-finance" target="21" />
+      <module name="ruoyi-biz-health" target="21" />
+      <module name="ruoyi-biz-inventory" target="21" />
+      <module name="ruoyi-biz-live" target="21" />
+      <module name="ruoyi-biz-marketing" target="21" />
+      <module name="ruoyi-biz-member" target="21" />
+      <module name="ruoyi-biz-order" target="21" />
+      <module name="ruoyi-biz-pet" target="21" />
+      <module name="ruoyi-biz-product" target="21" />
+      <module name="ruoyi-biz-reminder" target="21" />
+      <module name="ruoyi-biz-report" target="21" />
+      <module name="ruoyi-biz-service" target="21" />
+      <module name="ruoyi-common" target="21" />
+      <module name="ruoyi-common-ai" target="21" />
+      <module name="ruoyi-common-bom" target="1.5" />
+      <module name="ruoyi-common-core" target="21" />
+      <module name="ruoyi-common-doc" target="21" />
+      <module name="ruoyi-common-elasticsearch" target="21" />
+      <module name="ruoyi-common-encrypt" target="21" />
+      <module name="ruoyi-common-excel" target="21" />
+      <module name="ruoyi-common-job" target="21" />
+      <module name="ruoyi-common-json" target="21" />
+      <module name="ruoyi-common-liteflow" target="21" />
+      <module name="ruoyi-common-log" target="21" />
+      <module name="ruoyi-common-mail" target="21" />
+      <module name="ruoyi-common-mcp" target="21" />
+      <module name="ruoyi-common-mqtt" target="21" />
+      <module name="ruoyi-common-mybatis" target="21" />
+      <module name="ruoyi-common-oss" target="21" />
+      <module name="ruoyi-common-push" target="21" />
+      <module name="ruoyi-common-redis" target="21" />
+      <module name="ruoyi-common-satoken" target="21" />
+      <module name="ruoyi-common-security" target="21" />
+      <module name="ruoyi-common-sensitive" target="21" />
+      <module name="ruoyi-common-sms" target="21" />
+      <module name="ruoyi-common-social" target="21" />
+      <module name="ruoyi-common-translation" target="21" />
+      <module name="ruoyi-common-web" target="21" />
+      <module name="ruoyi-demo" target="21" />
+      <module name="ruoyi-extend" target="21" />
+      <module name="ruoyi-gen" target="21" />
+      <module name="ruoyi-job" target="21" />
+      <module name="ruoyi-modules" target="21" />
+      <module name="ruoyi-monitor-admin" target="21" />
+      <module name="ruoyi-snailai-server" target="21" />
+      <module name="ruoyi-snailjob-server" target="21" />
+      <module name="ruoyi-system" target="21" />
+      <module name="ruoyi-workflow" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ruoyi-admin" options="-parameters" />
+      <module name="ruoyi-ai" options="-parameters" />
+      <module name="ruoyi-api" options="-parameters" />
+      <module name="ruoyi-biz" options="-parameters" />
+      <module name="ruoyi-biz-ad" options="-parameters" />
+      <module name="ruoyi-biz-appointment" options="-parameters" />
+      <module name="ruoyi-biz-boarding" options="-parameters" />
+      <module name="ruoyi-biz-cashier" options="-parameters" />
+      <module name="ruoyi-biz-commission" options="-parameters" />
+      <module name="ruoyi-biz-common" options="-parameters" />
+      <module name="ruoyi-biz-finance" options="-parameters" />
+      <module name="ruoyi-biz-health" options="-parameters" />
+      <module name="ruoyi-biz-inventory" options="-parameters" />
+      <module name="ruoyi-biz-live" options="-parameters" />
+      <module name="ruoyi-biz-marketing" options="-parameters" />
+      <module name="ruoyi-biz-member" options="-parameters" />
+      <module name="ruoyi-biz-order" options="-parameters" />
+      <module name="ruoyi-biz-pet" options="-parameters" />
+      <module name="ruoyi-biz-product" options="-parameters" />
+      <module name="ruoyi-biz-reminder" options="-parameters" />
+      <module name="ruoyi-biz-report" options="-parameters" />
+      <module name="ruoyi-biz-service" options="-parameters" />
+      <module name="ruoyi-common" options="-parameters" />
+      <module name="ruoyi-common-ai" options="-parameters" />
+      <module name="ruoyi-common-core" options="-parameters" />
+      <module name="ruoyi-common-doc" options="-parameters" />
+      <module name="ruoyi-common-elasticsearch" options="-parameters" />
+      <module name="ruoyi-common-encrypt" options="-parameters" />
+      <module name="ruoyi-common-excel" options="-parameters" />
+      <module name="ruoyi-common-job" options="-parameters" />
+      <module name="ruoyi-common-json" options="-parameters" />
+      <module name="ruoyi-common-liteflow" options="-parameters" />
+      <module name="ruoyi-common-log" options="-parameters" />
+      <module name="ruoyi-common-mail" options="-parameters" />
+      <module name="ruoyi-common-mcp" options="-parameters" />
+      <module name="ruoyi-common-mqtt" options="-parameters" />
+      <module name="ruoyi-common-mybatis" options="-parameters" />
+      <module name="ruoyi-common-oss" options="-parameters" />
+      <module name="ruoyi-common-push" options="-parameters" />
+      <module name="ruoyi-common-redis" options="-parameters" />
+      <module name="ruoyi-common-satoken" options="-parameters" />
+      <module name="ruoyi-common-security" options="-parameters" />
+      <module name="ruoyi-common-sensitive" options="-parameters" />
+      <module name="ruoyi-common-sms" options="-parameters" />
+      <module name="ruoyi-common-social" options="-parameters" />
+      <module name="ruoyi-common-translation" options="-parameters" />
+      <module name="ruoyi-common-web" options="-parameters" />
+      <module name="ruoyi-demo" options="-parameters" />
+      <module name="ruoyi-extend" options="-parameters" />
+      <module name="ruoyi-gen" options="-parameters" />
+      <module name="ruoyi-job" options="-parameters" />
+      <module name="ruoyi-modules" options="-parameters" />
+      <module name="ruoyi-monitor-admin" options="-parameters" />
+      <module name="ruoyi-snailai-server" options="-parameters" />
+      <module name="ruoyi-snailjob-server" options="-parameters" />
+      <module name="ruoyi-system" options="-parameters" />
+      <module name="ruoyi-vue-plus" options="-parameters" />
+      <module name="ruoyi-workflow" options="-parameters" />
+    </option>
+  </component>
+</project>

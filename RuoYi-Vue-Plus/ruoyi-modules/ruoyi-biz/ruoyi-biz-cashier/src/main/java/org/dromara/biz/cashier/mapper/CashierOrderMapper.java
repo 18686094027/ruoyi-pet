@@ -1,0 +1,9 @@
+package org.dromara.biz.cashier.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import org.dromara.biz.cashier.entity.CashierOrder;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface CashierOrderMapper extends BaseMapper<CashierOrder> {
+}

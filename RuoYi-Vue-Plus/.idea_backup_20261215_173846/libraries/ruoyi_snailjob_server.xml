@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ruoyi-snailjob-server">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ruoyi-extend/ruoyi-snailjob-server/target/ruoyi-snailjob-server.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

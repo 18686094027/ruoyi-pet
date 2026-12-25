@@ -1,0 +1,67 @@
+﻿-- ============================================================
+-- 美容/寄养/寄养房间表注释 (基于实际列名)
+-- ============================================================
+
+ALTER TABLE pet_grooming
+  COMMENT='美容记录表',
+  MODIFY COLUMN id bigint(20) NOT NULL AUTO_INCREMENT COMMENT '记录ID',
+  MODIFY COLUMN tenant_id bigint(20) DEFAULT NULL COMMENT '租户ID',
+  MODIFY COLUMN pet_id bigint(20) DEFAULT NULL COMMENT '宠物ID',
+  MODIFY COLUMN member_id bigint(20) DEFAULT NULL COMMENT '会员ID',
+  MODIFY COLUMN order_id bigint(20) DEFAULT NULL COMMENT '关联订单ID',
+  MODIFY COLUMN service_date datetime DEFAULT NULL COMMENT '服务日期',
+  MODIFY COLUMN service_type tinyint(4) DEFAULT NULL COMMENT '美容类型:1-洗澡 2-剪毛 3-造型 4-SPA',
+  MODIFY COLUMN groomer_id bigint(20) DEFAULT NULL COMMENT '美容师ID',
+  MODIFY COLUMN groomer_name varchar(64) DEFAULT NULL COMMENT '美容师姓名',
+  MODIFY COLUMN before_images varchar(1000) DEFAULT NULL COMMENT '服务前照片(JSON)',
+  MODIFY COLUMN after_images varchar(1000) DEFAULT NULL COMMENT '服务后照片(JSON)',
+  MODIFY COLUMN duration int(11) DEFAULT NULL COMMENT '服务时长(分钟)',
+  MODIFY COLUMN cost decimal(12,2) DEFAULT NULL COMMENT '费用',
+  MODIFY COLUMN rating tinyint(4) DEFAULT NULL COMMENT '评分:1-5星',
+  MODIFY COLUMN comment varchar(500) DEFAULT NULL COMMENT '顾客评价',
+  MODIFY COLUMN remark varchar(255) DEFAULT NULL COMMENT '备注',
+  MODIFY COLUMN created_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  MODIFY COLUMN updated_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '更新时间',
+  MODIFY COLUMN deleted tinyint(4) DEFAULT 0 COMMENT '删除标记';
+
+ALTER TABLE pet_boarding
+  COMMENT='寄养记录表',
+  MODIFY COLUMN id bigint(20) NOT NULL AUTO_INCREMENT COMMENT '记录ID',
+  MODIFY COLUMN tenant_id bigint(20) DEFAULT NULL COMMENT '租户ID',
+  MODIFY COLUMN pet_id bigint(20) DEFAULT NULL COMMENT '宠物ID',
+  MODIFY COLUMN member_id bigint(20) DEFAULT NULL COMMENT '会员ID',
+  MODIFY COLUMN order_id bigint(20) DEFAULT NULL COMMENT '关联订单ID',
+  MODIFY COLUMN start_date datetime DEFAULT NULL COMMENT '入住时间',
+  MODIFY COLUMN end_date datetime DEFAULT NULL COMMENT '离店时间',
+  MODIFY COLUMN cage_type tinyint(4) DEFAULT NULL COMMENT '笼位类型:1-标准 2-豪华 3-套房',
+  MODIFY COLUMN cage_no varchar(32) DEFAULT NULL COMMENT '笼位编号',
+  MODIFY COLUMN food_type varchar(128) DEFAULT NULL COMMENT '喂食类型',
+  MODIFY COLUMN food_amount varchar(128) DEFAULT NULL COMMENT '喂食量',
+  MODIFY COLUMN special_needs varchar(500) DEFAULT NULL COMMENT '特殊需求',
+  MODIFY COLUMN status tinyint(4) DEFAULT NULL COMMENT '状态:0-待入住 1-已入住 2-已离店 3-已取消',
+  MODIFY COLUMN daily_records text DEFAULT NULL COMMENT '每日记录(JSON)',
+  MODIFY COLUMN total_cost decimal(12,2) DEFAULT NULL COMMENT '总费用',
+  MODIFY COLUMN remark varchar(255) DEFAULT NULL COMMENT '备注',
+  MODIFY COLUMN created_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  MODIFY COLUMN updated_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '更新时间',
+  MODIFY COLUMN deleted tinyint(4) DEFAULT 0 COMMENT '删除标记';
+
+ALTER TABLE boarding_room
+  COMMENT='寄养房间/笼位表',
+  MODIFY COLUMN id bigint(20) NOT NULL AUTO_INCREMENT COMMENT '房间ID',
+  MODIFY COLUMN tenant_id bigint(20) DEFAULT NULL COMMENT '租户ID',
+  MODIFY COLUMN store_id bigint(20) DEFAULT NULL COMMENT '店铺ID',
+  MODIFY COLUMN room_no varchar(32) DEFAULT NULL COMMENT '房间编号',
+  MODIFY COLUMN room_name varchar(64) DEFAULT NULL COMMENT '房间名称',
+  MODIFY COLUMN room_type tinyint(4) DEFAULT NULL COMMENT '房间类型:1-标准间 2-豪华间 3-套房',
+  MODIFY COLUMN area decimal(10,2) DEFAULT NULL COMMENT '面积(㎡)',
+  MODIFY COLUMN daily_price decimal(10,2) DEFAULT NULL COMMENT '日单价',
+  MODIFY COLUMN hourly_price decimal(10,2) DEFAULT NULL COMMENT '小时单价',
+  MODIFY COLUMN capacity int(11) DEFAULT 1 COMMENT '可容纳数量(只)',
+  MODIFY COLUMN pet_type tinyint(4) DEFAULT NULL COMMENT '适用宠物:1-猫 2-狗 3-通用',
+  MODIFY COLUMN description varchar(500) DEFAULT NULL COMMENT '房间描述',
+  MODIFY COLUMN remark varchar(500) DEFAULT NULL COMMENT '备注',
+  MODIFY COLUMN status tinyint(4) DEFAULT 0 COMMENT '状态:0-空闲 1-使用中 2-维护中',
+  MODIFY COLUMN created_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+  MODIFY COLUMN updated_at datetime DEFAULT CURRENT_TIMESTAMP COMMENT '更新时间',
+  MODIFY COLUMN deleted tinyint(4) DEFAULT 0 COMMENT '删除标记';

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ruoyi-common-json-6.1.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ruoyi-common/ruoyi-common-json/target/ruoyi-common-json-6.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

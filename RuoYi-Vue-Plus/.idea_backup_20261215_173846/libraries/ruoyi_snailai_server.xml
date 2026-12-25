@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ruoyi-snailai-server">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ruoyi-extend/ruoyi-snailai-server/target/ruoyi-snailai-server.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

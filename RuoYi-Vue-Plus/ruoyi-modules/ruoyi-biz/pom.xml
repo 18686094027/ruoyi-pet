@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>ruoyi-modules</artifactId>
+        <groupId>org.dromara</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>ruoyi-biz</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        宠物业务模块 (biz)
+    </description>
+
+    <modules>
+        <module>ruoyi-biz-common</module>
+        <module>ruoyi-biz-product</module>
+        <module>ruoyi-biz-member</module>
+        <module>ruoyi-biz-order</module>
+        <module>ruoyi-biz-inventory</module>
+        <module>ruoyi-biz-pet</module>
+        <module>ruoyi-biz-appointment</module>
+        <module>ruoyi-biz-cashier</module>
+        <module>ruoyi-biz-ad</module>
+        <module>ruoyi-biz-marketing</module>
+        <module>ruoyi-biz-finance</module>
+        <module>ruoyi-biz-boarding</module>
+        <module>ruoyi-biz-service</module>
+        <module>ruoyi-biz-live</module>
+        <module>ruoyi-biz-health</module>
+        <module>ruoyi-biz-reminder</module>
+        <module>ruoyi-biz-commission</module>
+        <module>ruoyi-biz-report</module>
+    </modules>
+
+</project>

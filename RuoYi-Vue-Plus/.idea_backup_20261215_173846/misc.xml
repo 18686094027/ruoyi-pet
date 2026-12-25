@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/ruoyi-admin/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-api/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-ai/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-bom/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-core/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-doc/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-elasticsearch/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-encrypt/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-excel/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-job/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-json/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-liteflow/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-log/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-mail/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-mcp/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-mqtt/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-mybatis/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-oss/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-push/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-redis/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-satoken/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-security/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-sensitive/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-sms/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-social/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-translation/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-common/ruoyi-common-web/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-extend/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-extend/ruoyi-monitor-admin/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-extend/ruoyi-snailai-server/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-extend/ruoyi-snailjob-server/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-ai/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-ad/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-appointment/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-boarding/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-cashier/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-commission/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-common/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-finance/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-health/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-inventory/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-live/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-marketing/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-member/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-order/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-pet/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-product/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-reminder/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-report/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-biz/ruoyi-biz-service/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-demo/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-gen/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-job/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-system/pom.xml" />
+        <option value="$PROJECT_DIR$/ruoyi-modules/ruoyi-workflow/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" project-jdk-name="21 (2)" project-jdk-type="JavaSDK" />
+</project>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ruoyi-monitor-admin">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ruoyi-extend/ruoyi-monitor-admin/target/ruoyi-monitor-admin.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

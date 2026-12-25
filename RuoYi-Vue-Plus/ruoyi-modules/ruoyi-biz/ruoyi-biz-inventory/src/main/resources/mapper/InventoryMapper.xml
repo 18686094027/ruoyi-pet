@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.dromara.biz.inventory.mapper.InventoryMapper">
+
+    <select id="selectOverviewStats" resultType="java.util.HashMap">
+        SELECT
+            COUNT(*) AS totalSku,
+            COALESCE(SUM(quantity), 0) AS totalQty,
+            COALESCE(SUM(cost_price * quantity), 0) AS totalAmount,
+            COUNT(CASE WHEN quantity IS NOT NULL AND warning_qty IS NOT NULL AND quantity &lt;= warning_qty THEN 1 END) AS lowStockCount
+        FROM inventory
+    </select>
+
+    <select id="selectQtyByWarehouse" resultType="java.util.HashMap">
+        SELECT warehouse_id AS warehouseId, COALESCE(SUM(quantity), 0) AS quantity
+        FROM inventory
+        WHERE warehouse_id IS NOT NULL
+        GROUP BY warehouse_id
+    </select>
+
+</mapper>
